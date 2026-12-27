@@ -46,7 +46,6 @@ A selection of projects reflecting different sides of my engineering work.
 
 - **[Enterprise AI Assistant](https://github.com/aishasartaj1/AI-Powered-Enterprise-Assistant)** — tool routing across SQL, vectors and graphs, with privacy and observability features.
 - **[BabaTree](https://github.com/aishasartaj1/BabaTree)** — gamified prayer consistency with two Google ADK agents, an MCP prayer-time integration, and deterministic validation logic. Future tree-planting functionality is a planned phase, not a current feature.
-- **[PathReview](https://github.com/aishasartaj1/pathreview-ai301-fa26-s1)** — a portfolio review assistant combining GitHub/resume ingestion, RAG, tool-based analysis and safety guardrails.
 - **[Federated Learning with Differential Privacy](https://github.com/aishasartaj1/Federated-Learning-with-Differential-Privacy)** — federated averaging, private SGD and privacy accounting for image classification.
 - **[Personal Portfolio](https://github.com/aishasartaj1/aisha-sartaj-portfolio)** — a Next.js/TypeScript website with a visual language inspired by agent traces.
 
