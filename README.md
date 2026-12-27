@@ -1,6 +1,6 @@
 # Hi, I'm Aisha Sartaj 👋
 
-**Software Engineer @ Miracle Software Systems · Agentic AI · Full-Stack & Cloud Engineering · UCLA M.Eng. Data Science**
+**Software Engineer @ Miracle Software Systems · Agentic AI · Full-Stack & Cloud Engineering · UCLA M.Eng Data Science.**
 
 I build AI-powered applications end to end — from data pipelines and retrieval systems to agent orchestration, backend APIs, cloud deployment, and user experiences.
 
